@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="{{lang}}">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'self'; script-src 'self'; img-src 'self' data:; connect-src 'self'; manifest-src 'self'; base-uri 'self'; form-action 'none'">
+  <meta name="referrer" content="strict-origin-when-cross-origin">
+  <meta name="robots" content="{{page.robots}}">
+  <meta name="theme-color" content="{{site.themeColor}}">
+  <meta name="color-scheme" content="light">
+  <title>{{page.title}}</title>
+  <meta name="description" content="{{page.description}}">
+  {{{page.headLinks}}}
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="{{ui.brandName}}">
+  <meta property="og:title" content="{{page.title}}">
+  <meta property="og:description" content="{{page.description}}">
+  <meta property="og:url" content="{{page.canonical}}">
+  <meta property="og:locale" content="{{locale}}">
+  <meta name="twitter:card" content="summary">
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="{{assets.css}}">
+  <link rel="stylesheet" href="{{assets.printCss}}" media="print">
+  <noscript><link rel="stylesheet" href="{{assets.noscriptCss}}"></noscript>
+  <script type="module" src="{{assets.js}}"></script>
+  {{{page.jsonLd}}}
+</head>
+<body>
+  <a href="#main-content" class="skip-link">{{ui.skipLink}}</a>
+
+  {{> header}}
+
+  <main id="main-content" tabindex="-1">
+    <div class="container page-view">
+      {{{content}}}
+    </div>
+  </main>
+
+  {{> footer}}
+
+  <div id="toast" class="toast" role="status" aria-live="polite"></div>
+
+  {{> human-modal}}
+
+  <script type="application/json" id="app-config">{{{page.appConfig}}}</script>
+</body>
+</html>

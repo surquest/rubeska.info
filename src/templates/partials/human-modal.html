@@ -1,0 +1,25 @@
+<dialog id="human-modal" class="modal-dialog" aria-labelledby="human-modal-title" aria-describedby="human-modal-desc">
+  <div class="modal-header">
+    <h2 id="human-modal-title" class="modal-title">{{ui.modalTitle}}</h2>
+    <button type="button" class="modal-close" data-close-modal aria-label="{{ui.ariaCloseModal}}">&times;</button>
+  </div>
+  <p id="human-modal-desc" class="modal-desc">{{ui.modalDesc}}</p>
+
+  <input type="text" id="hp-website" name="website" class="hp-field" tabindex="-1" autocomplete="off" aria-hidden="true" aria-label="website" value="">
+
+  <div id="slider-track" class="slider-track">
+    <div id="slider-fill" class="slider-fill"></div>
+    <span id="slider-label" class="slider-label" aria-hidden="true">{{js.sliderPrompt}}</span>
+    <div id="slider-thumb" class="slider-thumb" role="slider" tabindex="0" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0" aria-valuetext="0 %" aria-label="{{ui.ariaSliderThumb}}">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><polyline points="9 18 15 12 9 6"></polyline></svg>
+    </div>
+  </div>
+
+  <p id="challenge-error" class="challenge-error" role="alert"></p>
+
+  <div class="modal-actions">
+    <button type="button" class="btn" data-close-modal>{{ui.btnCancel}}</button>
+  </div>
+
+  <p class="modal-note">{{ui.modalNote}}</p>
+</dialog>

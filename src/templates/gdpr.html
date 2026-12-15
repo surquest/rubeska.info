@@ -1,0 +1,27 @@
+<div class="gdpr-backbar">
+  <a href="{{page.links.home}}" class="btn btn-text">{{ui.btnBackHome}}</a>
+</div>
+
+<article class="gdpr-document">
+  <header class="gdpr-header">
+    <div class="gdpr-header-main">
+      <h1 class="page-title">{{doc.title}}</h1>
+      <p class="gdpr-subtitle">{{doc.subtitle}}</p>
+      {{{doc.noteHtml}}}
+    </div>
+    <button type="button" class="btn btn-tonal gdpr-print-btn" data-print>{{ui.btnPrint}}</button>
+  </header>
+
+  <div class="gdpr-layout">
+    <nav class="toc-box" aria-labelledby="toc-title">
+      <h2 id="toc-title" class="toc-title">{{ui.tocTitle}}</h2>
+      <ul class="toc-list">
+        {{{doc.tocHtml}}}
+      </ul>
+    </nav>
+
+    <div class="gdpr-content">
+      {{{doc.bodyHtml}}}
+    </div>
+  </div>
+</article>

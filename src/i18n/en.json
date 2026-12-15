@@ -1,0 +1,106 @@
+{
+  "lang": "en",
+  "locale": "en_GB",
+  "short": "EN",
+  "name": "English",
+  "pathPrefix": "/en",
+  "address": {
+    "city": "Prague 9",
+    "country": "Czech Republic"
+  },
+  "meta": {
+    "home": {
+      "title": "RUBEŠKA, SVJ Building No. 903, Vysočany",
+      "description": "Statutory details and official contacts of the RUBEŠKA unit owners' association, Nepilova 903/1, Prague 9 – Vysočany: Company ID {{org.ico}}, Data Box {{org.dataBoxId}}."
+    },
+    "gdprCameras": {
+      "title": "GDPR – CCTV System | RUBEŠKA, SVJ Building No. 903",
+      "description": "How the CCTV system at Nepilova 903/1, Prague 9 processes personal data: purpose, legal basis, 72-hour retention period and your rights as a data subject."
+    },
+    "notFound": {
+      "title": "Page not found | RUBEŠKA, SVJ Building No. 903",
+      "description": "The requested page does not exist."
+    }
+  },
+  "ui": {
+    "site": {
+      "skipLink": "Skip to main content",
+      "brandName": "RUBEŠKA, SVJ Building No. 903"
+    },
+    "navigation": {
+      "navHome": "Home",
+      "navGdpr": "GDPR – CCTV System",
+      "ariaMainNav": "Main navigation",
+      "ariaLangGroup": "Language selection"
+    },
+    "homeIdentification": {
+      "homeEyebrow": "Statutory Identification Details (Section 435 of the Czech Civil Code)",
+      "labelIco": "Company ID (IČO)",
+      "labelSeat": "Registered Office",
+      "labelRegister": "Public Register Entry",
+      "valRegisterPrefix": "Register of Unit Owners’ Associations maintained by the Municipal Court in Prague, Section S, Insert"
+    },
+    "homeContacts": {
+      "commTitle": "Official Communication Channels",
+      "labelDs": "Data Box (Datová schránka)",
+      "labelPost": "Mailing Address",
+      "postNote": "by post or dropped into the locked SVJ Committee mailbox inside the building (do not leave submissions at reception)",
+      "labelEmail": "E-mail Contact"
+    },
+    "emailWidget": {
+      "btnRevealEmail": "Show e-mail (human check)",
+      "printContactNote": "electronic contact after verification at {{origin}} (Data Box ID: {{org.dataBoxId}})",
+      "noscriptNote": "Please enable JavaScript to reveal the e-mail address, or use Data Box ({{org.dataBoxId}}) or the locked SVJ Committee mailbox inside the building."
+    },
+    "homeGdprNotice": {
+      "mandatoryTitle": "Mandatory Notices",
+      "gdprCardTitle": "Information on the Processing of Personal Data – CCTV Camera System (GDPR, Art. 13)",
+      "gdprCardBtn": "View GDPR Notice →"
+    },
+    "gdprPage": {
+      "btnBackHome": "← Back to Association Home",
+      "btnPrint": "Print / Save PDF",
+      "tocTitle": "Document contents"
+    },
+    "footer": {
+      "footerDsLabel": "Data Box"
+    },
+    "dataBoxWidget": {
+      "ariaCopyDs": "Copy Data Box ID"
+    },
+    "humanVerification": {
+      "modalTitle": "Human Verification",
+      "modalDesc": "To protect the SVJ Committee from automated e-mail harvesting and spam, please drag the slider all the way to the right. The Committee e-mail address will be revealed.",
+      "btnCancel": "Cancel",
+      "ariaCloseModal": "Close verification dialog",
+      "ariaSliderThumb": "Human verification slider",
+      "modalNote": "Keyboard: press the Right Arrow key repeatedly. Without verification, you can use Data Box ({{org.dataBoxId}}) or the locked SVJ Committee mailbox inside the building."
+    },
+    "notFoundPage": {
+      "notFoundTitle": "Page not found",
+      "notFoundText": "The requested page does not exist or has been moved.",
+      "notFoundBtn": "Go to the home page"
+    }
+  },
+  "js": {
+    "humanVerification": {
+      "sliderPrompt": "Slide to the right →",
+      "sliderVerified": "Verified ✓",
+      "toastUnlocked": "Committee e-mail contact unlocked.",
+      "errAutomated": "Verification cannot be completed in an automated browser.",
+      "errTooFast": "Please slide smoothly all the way to the right.",
+      "errIncomplete": "Drag the slider all the way to the right end to verify."
+    },
+    "emailWidget": {
+      "btnWriteEmail": "Write e-mail",
+      "ariaCopyEmail": "Copy e-mail address"
+    },
+    "clipboard": {
+      "titleCopy": "Copy",
+      "titleCopied": "Copied",
+      "toastCopiedDs": "Data Box ID copied to clipboard.",
+      "toastCopiedEmail": "E-mail address copied to clipboard.",
+      "toastCopyFailed": "Copy failed. Please select and copy manually."
+    }
+  }
+}

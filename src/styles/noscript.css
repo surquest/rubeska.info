@@ -1,0 +1,6 @@
+/* Loaded only inside <noscript>: hides controls that require JavaScript. */
+[data-print],
+.icon-btn,
+[data-reveal-contact] {
+  display: none !important;
+}

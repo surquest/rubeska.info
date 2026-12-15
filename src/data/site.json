@@ -1,0 +1,28 @@
+{
+  "origin": "https://rubeska.info",
+  "defaultLang": "cs",
+  "languages": ["cs", "en"],
+  "themeColor": "#ffffff",
+  "org": {
+    "shortName": "RUBEŠKA",
+    "legalName": "RUBEŠKA, společenství vlastníků jednotek v domě čp. 903 vkatastrálním území Vysočany v Praze",
+    "buildingNo": "903",
+    "ico": "267 75 981",
+    "dataBoxId": "ykgy8hz",
+    "registerInsert": "3789",
+    "address": {
+      "street": "Nepilova 903/1",
+      "district": "Vysočany",
+      "postalCode": "190 00",
+      "countryCode": "CZ"
+    }
+  },
+  "email": {
+    "comment": "XOR-obfuscated with the digits of org.ico + org.registerInsert; decoded only after the human check.",
+    "payload": [68, 79, 85, 88, 71, 121, 74, 68, 81, 82, 75, 82, 83, 24, 94, 89, 83, 86]
+  },
+  "pages": {
+    "home": { "path": "/", "template": "home" },
+    "gdprCameras": { "path": "/gdpr/kamery", "template": "gdpr", "markdown": "GDPR/kamery" }
+  }
+}

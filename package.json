@@ -1,0 +1,19 @@
+{
+  "name": "rubeska.info",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Static web for SVJ Rubeška (GitHub Pages)",
+  "type": "module",
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "build": "node scripts/build.mjs",
+    "serve": "node scripts/serve.mjs",
+    "start": "npm run build && npm run serve"
+  },
+  "license": "MIT",
+  "devDependencies": {
+    "marked": "^18.4.2"
+  }
+}

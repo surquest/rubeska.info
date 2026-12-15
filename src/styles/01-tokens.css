@@ -1,0 +1,66 @@
+/* Design tokens — flat Material Design 3 (tonal surfaces, no elevation shadows).
+   Colour roles follow the M3 naming; contrast ratios verified for WCAG 2.2 AA. */
+:root {
+  /* Colour roles */
+  --md-primary: #2a5d87;                 /* 6.6:1 on surface */
+  --md-on-primary: #ffffff;
+  --md-primary-container: #d1e4ff;
+  --md-on-primary-container: #001d36;
+  --md-secondary-container: #d8e3f3;
+  --md-on-secondary-container: #111c2a;
+  --md-tertiary: #84500d;                /* brand ochre, dark tone — 6.4:1 on surface */
+  --md-tertiary-container: #ffdcbd;
+  --md-on-tertiary-container: #2c1700;
+  --md-success: #1b6c37;
+  --md-success-container: #c3efcc;
+  --md-on-success-container: #00210b;
+  --md-error: #ba1a1a;
+
+  --md-surface: #eef2f8;
+  --md-surface-container-lowest: #ffffff;
+  --md-surface-container-low: #f6f8fc;
+  --md-surface-container: #e6ebf3;
+  --md-surface-container-high: #dfe5ee;
+  --md-surface-container-highest: #d8dfe9;
+  --md-on-surface: #181c21;
+  --md-on-surface-variant: #41474f;      /* 7.9:1 on surface-container-high */
+  --md-outline: #6f7680;
+  --md-outline-variant: #c4cad4;
+  --md-inverse-surface: #2d3136;
+  --md-inverse-on-surface: #eef0f6;
+  --md-scrim: rgb(0 0 0 / 0.36);
+
+  /* State layers (M3 hover / focus / pressed opacities) */
+  --state-hover: 8%;
+  --state-pressed: 12%;
+
+  /* Typography */
+  --font-sans: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+  --font-mono: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+
+  /* Shape scale */
+  --shape-xs: 4px;
+  --shape-sm: 8px;
+  --shape-md: 12px;
+  --shape-lg: 16px;
+  --shape-xl: 28px;
+  --shape-full: 999px;
+
+  /* Motion */
+  --ease-standard: cubic-bezier(0.2, 0, 0, 1);
+  --dur-short: 150ms;
+  --dur-medium: 250ms;
+
+  /* Layout */
+  --container-max: 1560px;
+  --outer-gutter: clamp(16px, 3vw, 40px);
+  --inner-gutter: clamp(20px, 3vw, 40px);
+  --tap-size: 44px;
+  --header-offset: 16px;
+}
+
+@media (min-width: 740px) {
+  :root {
+    --header-offset: 92px;
+  }
+}

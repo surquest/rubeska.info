@@ -1,0 +1,106 @@
+{
+  "lang": "cs",
+  "locale": "cs_CZ",
+  "short": "CZ",
+  "name": "Čeština",
+  "pathPrefix": "",
+  "address": {
+    "city": "Praha 9",
+    "country": ""
+  },
+  "meta": {
+    "home": {
+      "title": "RUBEŠKA, SVJ v domě čp. 903, Vysočany",
+      "description": "Identifikační údaje a oficiální kontakty společenství vlastníků jednotek RUBEŠKA, Nepilova 903/1, Praha 9 – Vysočany: IČO {{org.ico}}, datová schránka {{org.dataBoxId}}."
+    },
+    "gdprCameras": {
+      "title": "GDPR – Kamerový systém | RUBEŠKA, SVJ v domě čp. 903",
+      "description": "Informace o zpracování osobních údajů kamerovým systémem v domě čp. 903, Nepilova 903/1, Praha 9: účel, právní základ, doba uchování 72 hodin a práva subjektů údajů."
+    },
+    "notFound": {
+      "title": "Stránka nenalezena | RUBEŠKA, SVJ v domě čp. 903",
+      "description": "Požadovaná stránka neexistuje."
+    }
+  },
+  "ui": {
+    "site": {
+      "skipLink": "Přeskočit na hlavní obsah",
+      "brandName": "RUBEŠKA, SVJ v domě čp. 903"
+    },
+    "navigation": {
+      "navHome": "Úvod",
+      "navGdpr": "GDPR – Kamerový systém",
+      "ariaMainNav": "Hlavní navigace",
+      "ariaLangGroup": "Výběr jazyka"
+    },
+    "homeIdentification": {
+      "homeEyebrow": "Základní identifikační údaje (§ 435 občanského zákoníku)",
+      "labelIco": "IČO",
+      "labelSeat": "Sídlo",
+      "labelRegister": "Zápis ve veřejném rejstříku",
+      "valRegisterPrefix": "Rejstřík společenství vlastníků jednotek vedený Městským soudem v Praze, oddíl S, vložka"
+    },
+    "homeContacts": {
+      "commTitle": "Oficiální komunikační kanály",
+      "labelDs": "Datová schránka",
+      "labelPost": "Korespondenční adresa",
+      "postNote": "poštou nebo vhozením do uzamčené schránky výboru SVJ v domě (nepředávejte písemnosti přes recepci)",
+      "labelEmail": "E-mailový kontakt"
+    },
+    "emailWidget": {
+      "btnRevealEmail": "Zobrazit e-mail (ověření člověka)",
+      "printContactNote": "elektronický kontakt po ověření na {{origin}} (ID datové schránky: {{org.dataBoxId}})",
+      "noscriptNote": "Pro zobrazení e-mailu povolte JavaScript, nebo využijte datovou schránku ({{org.dataBoxId}}) či uzamčenou schránku výboru SVJ v domě."
+    },
+    "homeGdprNotice": {
+      "mandatoryTitle": "Povinné informace",
+      "gdprCardTitle": "Informace o zpracování osobních údajů – kamerový systém (GDPR, čl. 13)",
+      "gdprCardBtn": "Zobrazit informace (GDPR) →"
+    },
+    "gdprPage": {
+      "btnBackHome": "← Zpět na úvodní stránku SVJ",
+      "btnPrint": "Tisk / uložit PDF",
+      "tocTitle": "Obsah dokumentu"
+    },
+    "footer": {
+      "footerDsLabel": "ID DS"
+    },
+    "dataBoxWidget": {
+      "ariaCopyDs": "Kopírovat ID datové schránky"
+    },
+    "humanVerification": {
+      "modalTitle": "Ověření proti robotům",
+      "modalDesc": "Pro ochranu výboru SVJ před automatickým sběrem e-mailových adres a spamem prosím přetáhněte posuvník až na pravý konec. Po ověření se zobrazí e-mailová adresa výboru.",
+      "btnCancel": "Zrušit",
+      "ariaCloseModal": "Zavřít ověření",
+      "ariaSliderThumb": "Posuvník pro ověření člověka",
+      "modalNote": "Klávesnice: stiskněte opakovaně šipku doprava. Bez ověření můžete využít přímo datovou schránku ({{org.dataBoxId}}) nebo uzamčenou schránku výboru SVJ v domě."
+    },
+    "notFoundPage": {
+      "notFoundTitle": "Stránka nenalezena",
+      "notFoundText": "Požadovaná stránka neexistuje nebo byla přesunuta.",
+      "notFoundBtn": "Přejít na úvodní stránku"
+    }
+  },
+  "js": {
+    "humanVerification": {
+      "sliderPrompt": "Přetáhněte posuvník doprava →",
+      "sliderVerified": "Ověřeno ✓",
+      "toastUnlocked": "E-mailový kontakt výboru byl odemčen.",
+      "errAutomated": "Ověření nebylo možné dokončit v automatizovaném prostředí.",
+      "errTooFast": "Přetáhněte prosím posuvník plynule až na konec.",
+      "errIncomplete": "Pro dokončení přetáhněte posuvník až na pravý konec."
+    },
+    "emailWidget": {
+      "btnWriteEmail": "Napsat e-mail",
+      "ariaCopyEmail": "Kopírovat e-mailovou adresu"
+    },
+    "clipboard": {
+      "titleCopy": "Kopírovat",
+      "titleCopied": "Zkopírováno",
+      "toastCopiedDs": "ID datové schránky zkopírováno.",
+      "toastCopiedEmail": "E-mailová adresa zkopírována.",
+      "toastCopyFailed": "Kopírování se nezdařilo. Označte text ručně."
+    }
+  }
+}

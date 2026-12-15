@@ -1,0 +1,57 @@
+<section class="home-hero" aria-labelledby="home-title">
+  <header class="home-intro">
+    <p class="eyebrow">{{ui.homeEyebrow}}</p>
+    <h1 class="page-title" id="home-title">{{org.legalName}}</h1>
+  </header>
+
+  <dl class="statutory-grid">
+    <div class="statutory-item">
+      <dt class="kv-label">{{ui.labelIco}}</dt>
+      <dd class="kv-value"><span class="mono-pill">{{org.ico}}</span></dd>
+    </div>
+    <div class="statutory-item">
+      <dt class="kv-label">{{ui.labelSeat}}</dt>
+      <dd class="kv-value">{{seatFull}}</dd>
+    </div>
+    <div class="statutory-item statutory-item-wide">
+      <dt class="kv-label">{{ui.labelRegister}}</dt>
+      <dd class="kv-value">{{ui.valRegisterPrefix}} {{org.registerInsert}}</dd>
+    </div>
+  </dl>
+</section>
+
+<div class="home-grid">
+  <section class="home-contacts" aria-labelledby="contacts-title">
+    <h2 class="section-title" id="contacts-title">{{ui.commTitle}}</h2>
+    <dl class="kv-list">
+      <div class="kv-row">
+        <dt class="kv-label">{{ui.labelDs}}</dt>
+        <dd class="kv-value">
+          {{> ds-widget}}
+        </dd>
+      </div>
+      <div class="kv-row">
+        <dt class="kv-label">{{ui.labelPost}}</dt>
+        <dd class="kv-value">
+          {{seatFull}}
+          <span class="channel-note">{{ui.postNote}}</span>
+        </dd>
+      </div>
+      <div class="kv-row">
+        <dt class="kv-label">{{ui.labelEmail}}</dt>
+        <dd class="kv-value">
+          {{> email-widget}}
+        </dd>
+      </div>
+    </dl>
+  </section>
+
+  <section class="gdpr-highlight" aria-labelledby="notices-title">
+    <div class="gdpr-highlight-body">
+      <h2 class="eyebrow" id="notices-title">{{ui.mandatoryTitle}}</h2>
+      <h3 class="gdpr-highlight-title">{{ui.gdprCardTitle}}</h3>
+      <p class="gdpr-highlight-path">{{host}}/gdpr/kamery</p>
+    </div>
+    <a href="{{page.links.gdprCameras}}" class="btn btn-primary">{{ui.gdprCardBtn}}</a>
+  </section>
+</div>

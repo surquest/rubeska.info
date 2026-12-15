@@ -1,0 +1,111 @@
+/* Print stylesheet (SVJ noticeboard / archival PDF). Loaded with media="print" so it never blocks rendering. */
+@page {
+  margin: 14mm;
+}
+
+body {
+  background: #ffffff;
+  color: #000000;
+  font-size: 10.5pt;
+  line-height: 1.48;
+}
+
+.skip-link,
+.site-header,
+.site-footer,
+.gdpr-backbar,
+.toc-box,
+.btn,
+.icon-btn,
+.toast,
+.modal-dialog,
+.contact-widget[data-revealed="false"] {
+  display: none !important;
+}
+
+.contact-widget[data-revealed="false"] + .print-only-contact {
+  display: inline !important;
+  font-size: 9.5pt;
+}
+
+.mono-pill {
+  min-height: 0;
+  padding: 0;
+  border: 0;
+  background: transparent;
+  font-size: 10.5pt;
+}
+
+.copy-chip {
+  background: none;
+}
+
+.page-view {
+  padding: 0;
+}
+
+.container {
+  max-width: 100%;
+  padding: 0;
+}
+
+.card,
+.home-hero,
+.home-contacts,
+.gdpr-header,
+.gdpr-content,
+.gdpr-highlight {
+  margin: 0;
+  padding: 0;
+  border: 0;
+  border-radius: 0;
+  background: none;
+}
+
+.gdpr-highlight,
+.lang-legal-note,
+.effective-date {
+  color: #000000;
+}
+
+.gdpr-highlight-path {
+  padding: 0;
+  background: none;
+}
+
+.gdpr-layout {
+  display: block;
+  margin-top: 10px;
+}
+
+.gdpr-header {
+  padding-bottom: 8px;
+  margin-bottom: 10px;
+  border-bottom: 1px solid #94a3b8;
+}
+
+.gdpr-content {
+  max-width: none;
+}
+
+.sheet-header {
+  padding-bottom: 8px;
+  margin-bottom: 10px;
+}
+
+.gdpr-section {
+  padding: 10px 0;
+  break-inside: avoid;
+}
+
+.gdpr-content blockquote,
+.effective-date,
+.lang-legal-note {
+  border: 1px solid #94a3b8;
+  border-radius: 0;
+  background: #ffffff;
+}
+
+a {
+  color: #000000;
+}

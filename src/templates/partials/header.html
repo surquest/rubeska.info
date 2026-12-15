@@ -1,0 +1,18 @@
+<header class="site-header">
+  <div class="container">
+    <div class="header-inner">
+      <a href="{{page.links.home}}" class="brand-link">
+        <span>{{ui.brandName}}</span>
+      </a>
+      <div class="header-controls">
+        <nav class="header-nav" aria-label="{{ui.ariaMainNav}}">
+          <a href="{{page.links.home}}" class="nav-link" aria-current="{{page.current.home}}">{{ui.navHome}}</a>
+          <a href="{{page.links.gdprCameras}}" class="nav-link" aria-current="{{page.current.gdprCameras}}">{{ui.navGdpr}}</a>
+        </nav>
+        <div class="lang-switch" role="group" aria-label="{{ui.ariaLangGroup}}">
+          {{{page.langSwitch}}}
+        </div>
+      </div>
+    </div>
+  </div>
+</header>

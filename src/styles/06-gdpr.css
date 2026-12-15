@@ -1,0 +1,237 @@
+/* GDPR notice — editorial layout for Markdown-rendered content */
+.gdpr-backbar {
+  margin: -8px 0 12px -8px;
+}
+
+.gdpr-header,
+.toc-box,
+.gdpr-content {
+  background: var(--md-surface-container-lowest);
+  border-radius: var(--shape-lg);
+}
+
+@media (min-width: 768px) {
+  .gdpr-header,
+  .toc-box,
+  .gdpr-content {
+    border-radius: 24px;
+  }
+}
+
+.gdpr-header {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 16px;
+  padding: clamp(24px, 3vw, 36px) var(--inner-gutter);
+}
+
+@media (min-width: 760px) {
+  .gdpr-header {
+    flex-direction: row;
+    align-items: flex-start;
+    justify-content: space-between;
+    gap: 24px;
+  }
+}
+
+.gdpr-header-main {
+  min-width: 0;
+}
+
+.gdpr-header .page-title {
+  margin-bottom: 0;
+  text-wrap: pretty;
+}
+
+.gdpr-print-btn {
+  flex-shrink: 0;
+}
+
+.gdpr-header .lang-legal-note {
+  max-width: 82ch;
+  margin: 16px 0 0;
+}
+
+.gdpr-layout {
+  margin-top: 20px;
+}
+
+.gdpr-content {
+  padding: clamp(24px, 3.5vw, 44px) var(--inner-gutter);
+}
+
+.gdpr-subtitle {
+  margin: 8px 0 0;
+  font-size: 16px;
+  line-height: 1.5;
+  color: var(--md-on-surface-variant);
+}
+
+.toc-box {
+  margin-bottom: 20px;
+  padding: 20px 14px 16px;
+}
+
+.toc-title {
+  padding: 0 12px;
+}
+
+.toc-list {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 2px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+@media (min-width: 680px) {
+  .toc-list {
+    grid-template-columns: 1fr 1fr;
+    column-gap: 8px;
+  }
+}
+
+@media screen and (min-width: 960px) {
+  .gdpr-layout {
+    display: grid;
+    grid-template-columns: 340px minmax(0, 1fr);
+    align-items: start;
+    gap: 24px;
+    margin-top: 24px;
+  }
+
+  .toc-box {
+    margin-bottom: 0;
+  }
+
+  .toc-list {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}
+
+@media screen and (min-width: 960px) and (min-height: 640px) {
+  .toc-box {
+    position: sticky;
+    top: var(--header-offset);
+    max-height: calc(100dvh - var(--header-offset) - 16px);
+    overflow-y: auto;
+  }
+}
+
+.toc-link {
+  display: flex;
+  align-items: center;
+  min-height: 48px;
+  padding: 8px 12px;
+  border-radius: var(--shape-sm);
+  font-size: 14px;
+  font-weight: 500;
+  line-height: 1.35;
+  text-decoration: none;
+  color: var(--md-on-surface);
+  transition: background-color var(--dur-short) var(--ease-standard);
+}
+
+.toc-link:hover {
+  background: color-mix(in srgb, var(--md-on-surface) var(--state-hover), transparent);
+  color: var(--md-on-surface);
+  text-decoration: underline;
+}
+
+/* Tonal notes (legal note, callout, effective date) */
+.lang-legal-note,
+.gdpr-content blockquote,
+.effective-date {
+  margin: 16px 0;
+  padding: 16px 20px;
+  border-radius: var(--shape-md);
+}
+
+.lang-legal-note {
+  background: var(--md-secondary-container);
+  color: var(--md-on-secondary-container);
+  font-size: 14px;
+  line-height: 1.5;
+}
+
+.gdpr-content blockquote {
+  background: var(--md-tertiary-container);
+  color: var(--md-on-tertiary-container);
+}
+
+.effective-date {
+  margin-bottom: 0;
+  background: var(--md-surface-container-highest);
+  font-size: 14px;
+  font-weight: 500;
+}
+
+.gdpr-section {
+  padding: 24px 0;
+  border-top: 1px solid var(--md-outline-variant);
+  scroll-margin-top: var(--header-offset);
+}
+
+.gdpr-section:first-child {
+  padding-top: 0;
+  border-top: 0;
+}
+
+.gdpr-section:last-child {
+  padding-bottom: 0;
+}
+
+/* Title large */
+.gdpr-section h2 {
+  margin: 0 0 12px;
+  font-size: 22px;
+  font-weight: 500;
+  line-height: 1.3;
+  color: var(--md-on-surface);
+}
+
+/* Title medium */
+.gdpr-section h3 {
+  margin: 20px 0 8px;
+  font-size: 16px;
+  font-weight: 600;
+  line-height: 1.5;
+}
+
+.gdpr-section p,
+.gdpr-section li {
+  max-width: 82ch;
+  overflow-wrap: break-word;
+}
+
+.gdpr-section p {
+  margin: 0 0 12px;
+}
+
+.gdpr-section p:last-child {
+  margin-bottom: 0;
+}
+
+.gdpr-section ul,
+.gdpr-section ol {
+  margin: 8px 0 16px;
+  padding-left: 22px;
+}
+
+.gdpr-section li {
+  margin-bottom: 10px;
+}
+
+.gdpr-section li:last-child {
+  margin-bottom: 0;
+}
+
+.gdpr-section li::marker {
+  color: var(--md-primary);
+}
+
+.gdpr-section ol li::marker {
+  font-weight: 600;
+}
