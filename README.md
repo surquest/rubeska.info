@@ -19,6 +19,7 @@ src/
 scripts/
   build.mjs                 static site generator -> dist/
   serve.mjs                 local preview server mimicking GitHub Pages
+package.json                
 ```
 
 ### Editing content
