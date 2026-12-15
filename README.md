@@ -54,6 +54,9 @@ notice panels, and the GDPR notice places its sticky table of contents beside th
 document sheet. The print stylesheet keeps the notice in a single column without
 navigation.
 
+Below 740px, the header shows a hamburger menu for Home and the GDPR camera
+notice. The language switch stays visible, and the menu works without JavaScript.
+
 ## URLs
 
 | URL                | Page                            |

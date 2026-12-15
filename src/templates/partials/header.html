@@ -4,14 +4,20 @@
       <a href="{{page.links.home}}" class="brand-link">
         <span>{{ui.brandName}}</span>
       </a>
-      <div class="header-controls">
-        <nav class="header-nav" aria-label="{{ui.ariaMainNav}}">
-          <a href="{{page.links.home}}" class="nav-link" aria-current="{{page.current.home}}">{{ui.navHome}}</a>
-          <a href="{{page.links.gdprCameras}}" class="nav-link" aria-current="{{page.current.gdprCameras}}">{{ui.navGdpr}}</a>
-        </nav>
-        <div class="lang-switch" role="group" aria-label="{{ui.ariaLangGroup}}">
-          {{{page.langSwitch}}}
-        </div>
+      <div class="header-nav-desktop">
+        {{> header-nav}}
+      </div>
+      <details class="header-menu">
+        <summary class="icon-btn header-menu-toggle" aria-label="{{ui.ariaNavMenu}}">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true" focusable="false">
+            <path class="menu-icon" d="M4 6h16M4 12h16M4 18h16"></path>
+            <path class="menu-close-icon" d="m6 6 12 12M18 6 6 18"></path>
+          </svg>
+        </summary>
+        {{> header-nav}}
+      </details>
+      <div class="lang-switch" role="group" aria-label="{{ui.ariaLangGroup}}">
+        {{{page.langSwitch}}}
       </div>
     </div>
   </div>
