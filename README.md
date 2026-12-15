@@ -82,3 +82,8 @@ npx lighthouse http://localhost:8080/ --only-categories=performance,accessibilit
 
 `.github/workflows/pages.yml` builds and deploys on every push to `main`.
 In repository **Settings → Pages** set **Source: GitHub Actions** and the custom domain `rubeska.info`.
+
+This repository uses Git's SHA-256 object format. The Pages workflow uses
+`actions/checkout@v6.0.3`, which supports that format. If an older run failed
+during checkout, start a new run from `main` after pushing the updated workflow;
+rerunning the old run uses its original revision.
