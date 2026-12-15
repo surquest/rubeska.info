@@ -7,18 +7,23 @@ JSON translations and Markdown into plain static HTML in `dist/`.
 
 ## Structure
 
-```
+```text
 src/
-  data/site.json            language-neutral data (org details, pages, origin)
-  i18n/cs.json, en.json     all UI / meta / runtime texts per language
-  GDPR/kamery/cs.md, en.md  GDPR notice (Markdown, front matter + {{placeholders}})
-  templates/                page templates + partials (header, footer, widgets, modal)
-  styles/                   CSS modules (01-06 bundled into main.css), print.css, noscript.css
-  javascript/               ES modules (main.js entry point)
-  static/                   files copied as-is (favicon)
+├── data/
+│   └── site.json                  # Shared org details, pages, and origin
+├── i18n/
+│   ├── cs.json                    # Czech UI, meta, and runtime texts
+│   └── en.json                    # English UI, meta, and runtime texts
+├── GDPR/kamery/
+│   ├── cs.md                      # Czech GDPR notice
+│   └── en.md                      # English GDPR notice
+├── templates/                     # Page templates and partials
+├── styles/                        # CSS modules, print, and noscript styles
+├── javascript/                    # ES modules (main.js entry point)
+└── static/                        # Files copied unchanged (favicon)
 scripts/
-  build.mjs                 static site generator -> dist/
-  serve.mjs                 local preview server mimicking GitHub Pages
+├── build.mjs                      # Static site generator → dist/
+└── serve.mjs                      # Local preview server
 package.json                
 ```
 
